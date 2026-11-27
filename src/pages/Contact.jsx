@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink, MapPin, Compass, MessageSquare } from 'lucide-react';
+import { ExternalLink, MapPin, Compass, MessageSquare, Navigation } from 'lucide-react';
 
 export const socialLinks = [
   {
@@ -89,10 +89,10 @@ const Contact = () => {
             <MessageSquare size={14} /> Kanal Resmi & Media Sosial
           </span>
           <h1 className="text-3xl md:text-4xl font-black text-slate-900 mt-4 mb-3">
-            Contact Us
+            Kontak Kami
           </h1>
           <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-            Terhubung langsung dengan <strong className="text-slate-900">UKM-F REGISTER FPIK Universitas Diponegoro</strong> untuk informasi kegiatan, kerja sama riset geospasial, maupun permohonan data spasial.
+            Terhubung langsung dengan <strong className="text-slate-900">UKM-F REGISTER FPIK Universitas Diponegoro</strong> melalui kanal media sosial resmi atau kunjungi sekretariat kami.
           </p>
         </section>
 
@@ -135,30 +135,60 @@ const Contact = () => {
           ))}
         </section>
 
-        {/* Informasi Sekretariat / Lokasi Kampus */}
-        <section className="bg-sky-50/70 border border-sky-200 rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div className="flex items-start gap-4">
-            <div className="w-12 h-12 bg-sky-500 text-white rounded-2xl flex items-center justify-center flex-shrink-0 shadow-sm">
-              <MapPin size={24} />
+        {/* Informasi Sekretariat UKM (Office REGISTER) + Google Maps */}
+        <section className="bg-sky-50/70 border-2 border-sky-200 rounded-3xl p-6 sm:p-8 md:p-10 grid lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-6 space-y-5">
+            <div className="flex items-start gap-4">
+              <div className="w-12 h-12 bg-sky-500 text-white rounded-2xl flex items-center justify-center flex-shrink-0 shadow-sm">
+                <MapPin size={24} />
+              </div>
+              <div>
+                <span className="text-xs font-bold text-sky-600 uppercase tracking-wider">
+                  Sekretariat UKM-F REGISTER
+                </span>
+                <h3 className="text-xl md:text-2xl font-black text-slate-900 mt-0.5">
+                  Office REGISTER
+                </h3>
+                <p className="text-slate-700 text-sm mt-2 leading-relaxed font-medium">
+                  Jl. Gondang Timur IV No.50, RT.004/RW.01, Bulusan, Kec. Tembalang, Kota Semarang, Jawa Tengah 50277
+                </p>
+                <p className="text-xs text-slate-500 mt-1.5 font-mono">
+                  Plus Code: WCPV+5V Bulusan, Kota Semarang
+                </p>
+              </div>
             </div>
-            <div>
-              <span className="text-xs font-bold text-sky-600 uppercase tracking-wider">
-                Sekretariat Organisasi
-              </span>
-              <h3 className="text-lg md:text-xl font-extrabold text-slate-900 mt-0.5">
-                Fakultas Perikanan dan Ilmu Kelautan (FPIK)
-              </h3>
-              <p className="text-slate-600 text-xs sm:text-sm mt-1 leading-relaxed">
-                Universitas Diponegoro, Jl. Prof. Jacub Rais, Tembalang, Kota Semarang, Jawa Tengah 50275
-              </p>
+
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <div className="bg-white border border-sky-200 rounded-xl px-4 py-2.5 flex items-center gap-2.5 shadow-sm">
+                <Compass size={18} className="text-sky-500" />
+                <div>
+                  <div className="text-[10px] font-bold text-slate-400 uppercase">Koordinat Sekretariat</div>
+                  <div className="text-xs font-mono font-extrabold text-slate-800">07°03'52"S 110°26'27"E</div>
+                </div>
+              </div>
+
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Office+REGISTER+Jl.+Gondang+Timur+IV+No.50+Bulusan+Tembalang+Semarang"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs px-5 py-3.5 rounded-xl transition shadow-sm"
+              >
+                <Navigation size={15} />
+                Buka di Google Maps
+              </a>
             </div>
           </div>
 
-          <div className="bg-white border border-sky-200 rounded-2xl px-5 py-3.5 flex items-center gap-3 flex-shrink-0 shadow-sm">
-            <Compass size={20} className="text-sky-500" />
-            <div>
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Koordinat Kampus</div>
-              <div className="text-xs font-mono font-extrabold text-slate-800">07°03'S 110°26'E</div>
+          {/* Pratinjau Peta Google Maps */}
+          <div className="lg:col-span-6">
+            <div className="rounded-2xl overflow-hidden border-2 border-sky-200 shadow-md bg-white h-64 sm:h-72">
+              <iframe
+                title="Lokasi Office REGISTER"
+                className="w-full h-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Jl.%20Gondang%20Timur%20IV%20No.50,%20Bulusan,%20Tembalang,%20Semarang&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              ></iframe>
             </div>
           </div>
         </section>
