@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { HashRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';import { Menu, X } from 'lucide-react';
 import Home from './pages/Home';
 import About from './pages/About';
 import Geoportal from './pages/Geoportal';
@@ -8,8 +7,8 @@ import Contact, { socialLinks } from './pages/Contact';
 
 export const RegisterLogo = ({ size = "h-10" }) => (
   <div className="flex items-center gap-2">
-    <img 
-      src="/logo-register.png" 
+<img 
+      src={`${import.meta.env.BASE_URL}logo-register.png`}
       alt="REGISTER Undip" 
       className={`${size} w-auto object-contain fallback-hidden`}
       onError={(e) => {
