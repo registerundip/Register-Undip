@@ -34,7 +34,7 @@ const Geoportal = () => {
           {/* Kolom Kanan: Screenshot Antarmuka WebGIS */}
           <div className="flex-1 w-full">
             <a 
-              href="https://marpotnew.vercel.app" 
+              href="https://marinereport.vercel.app/" 
               target="_blank" 
               rel="noreferrer"
               className="block rounded-2xl overflow-hidden border-2 border-white/40 shadow-2xl bg-sky-600/50 group"
