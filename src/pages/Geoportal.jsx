@@ -21,7 +21,7 @@ const Geoportal = () => {
             </p>
             
             <a 
-              href="https://marpotnew.vercel.app" 
+              href="https://marinereport.vercel.app/" 
               target="_blank" 
               rel="noreferrer"
               className="inline-flex items-center gap-2 bg-white text-sky-600 px-8 py-4 rounded-full font-extrabold hover:bg-sky-50 transition shadow-lg"
